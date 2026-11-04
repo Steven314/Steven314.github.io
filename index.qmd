@@ -10,7 +10,7 @@ about:
   links:
     - text: LinkedIn
       icon: linkedin
-      href: https://www.linkedin.com/in/steven-carter-77b391271/
+      href: https://www.linkedin.com/in/s-l-carter-77b391271/
     - text: GitHub
       icon: github
       href: https://github.com/Steven314
