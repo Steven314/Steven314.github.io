@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://slcarter.com/books.html</loc>
-    <lastmod>2026-10-02T10:41:43.123Z</lastmod>
-  </url>
-  <url>
-    <loc>https://slcarter.com/posts/2025-03-01-data-sci-advice/index.html</loc>
-    <lastmod>2026-08-01T17:24:34.164Z</lastmod>
-  </url>
-  <url>
-    <loc>https://slcarter.com/posts/2024-11-28-classification-errors/index.html</loc>
-    <lastmod>2026-08-01T17:24:34.164Z</lastmod>
+    <loc>https://slcarter.com/tech.html</loc>
+    <lastmod>2026-12-16T19:07:14.749Z</lastmod>
   </url>
   <url>
     <loc>https://slcarter.com/posts/2025-10-06-distance-lab/index.html</loc>
-    <lastmod>2026-08-01T17:24:34.165Z</lastmod>
-  </url>
-  <url>
-    <loc>https://slcarter.com/index.html</loc>
-    <lastmod>2026-08-01T17:24:34.163Z</lastmod>
-  </url>
-  <url>
-    <loc>https://slcarter.com/posts.html</loc>
-    <lastmod>2026-08-01T17:24:34.163Z</lastmod>
+    <lastmod>2026-12-16T19:07:14.746Z</lastmod>
   </url>
   <url>
     <loc>https://slcarter.com/posts/2025-03-06-json-extraction/index.html</loc>
-    <lastmod>2026-08-01T17:24:34.164Z</lastmod>
+    <lastmod>2026-12-16T19:07:14.743Z</lastmod>
   </url>
   <url>
-    <loc>https://slcarter.com/tech.html</loc>
-    <lastmod>2026-08-01T17:24:34.165Z</lastmod>
+    <loc>https://slcarter.com/posts/2024-11-28-classification-errors/index.html</loc>
+    <lastmod>2026-12-16T19:07:14.742Z</lastmod>
+  </url>
+  <url>
+    <loc>https://slcarter.com/books.html</loc>
+    <lastmod>2026-12-16T19:07:14.676Z</lastmod>
+  </url>
+  <url>
+    <loc>https://slcarter.com/index.html</loc>
+    <lastmod>2026-12-16T19:07:14.740Z</lastmod>
+  </url>
+  <url>
+    <loc>https://slcarter.com/posts/2025-03-01-data-sci-advice/index.html</loc>
+    <lastmod>2026-12-16T19:07:14.742Z</lastmod>
+  </url>
+  <url>
+    <loc>https://slcarter.com/posts.html</loc>
+    <lastmod>2026-12-16T19:07:14.740Z</lastmod>
   </url>
 </urlset>
